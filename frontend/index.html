@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retro-Gaming Vault</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Retro-Gaming Vault</h1>
+    <p>Gestor de colección de videojuegos físicos y digitales.</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Agregar Juego</h2>
+      <form id="gameForm">
+        <label>Nombre <input type="text" id="name" required /></label>
+        <label>Plataforma <input type="text" id="platform" required /></label>
+        <label>Año <input type="number" id="year" min="1970" max="2100" value="2023" required /></label>
+        <label>Género <input type="text" id="genre" required /></label>
+        <label>Publisher <input type="text" id="publisher" required /></label>
+        <button type="submit">Guardar</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Galería de Juegos</h2>
+      <div id="gamesList" class="games-grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
